@@ -1,0 +1,83 @@
+       :root {
+            --glass: rgba(255, 255, 255, 0.2);
+            --text: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+        body {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text);
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(2, 350px);
+            grid-template-rows: repeat(2, 250px);
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Clock */
+        #time { font-size: 3rem; font-weight: bold; }
+        #greeting { font-size: 1.2rem; opacity: 0.8; }
+
+        /* Todo List */
+        .todo-input {
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid white;
+            color: white;
+            padding: 5px;
+            outline: none;
+            width: 100%;
+        }
+
+        .todo-list {
+            list-style: none;
+            overflow-y: auto;
+            margin-top: 10px;
+        }
+
+        .todo-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Quote */
+        #quote-text { font-style: italic; font-size: 1rem; }
+        #quote-author { font-weight: bold; margin-top: 10px; display: block; font-size: 0.8rem; }
+
+        button {
+            cursor: pointer;
+            background: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+    

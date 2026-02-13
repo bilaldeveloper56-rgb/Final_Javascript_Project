@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenDash | Productivity Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" async></script>
+</head>
+<body>
+
+    <div class="dashboard">
+        <div class="card">
+            <div>
+                <p id="greeting">Good Morning,</p>
+                <h1 id="time">00:00</h1>
+            </div>
+            <p id="date">Loading date...</p>
+        </div>
+
+        <div class="card">
+            <h3>Weather</h3>
+            <div id="weather-container">
+                <h2 id="temp">22°C</h2>
+                <p id="desc">Clear Skies</p>
+            </div>
+            <p style="font-size: 0.7rem; opacity: 0.7;">London, UK</p>
+        </div>
+
+        <div class="card">
+            <h3>Focus Tasks</h3>
+            <ul class="todo-list" id="todo-list"></ul>
+            <input type="text" id="todo-input" class="todo-input" placeholder="Add a task...">
+        </div>
+
+        <div class="card">
+            <h3>Daily Wisdom</h3>
+            <div>
+                <p id="quote-text">"The only way to do great work is to love what you do."</p>
+                <span id="quote-author">- Steve Jobs</span>
+            </div>
+            <button onclick="fetchQuote()">New Quote</button>
+        </div>
+    </div>
+</body>
+</html>
